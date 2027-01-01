@@ -6,7 +6,7 @@
    "id": "ch.xxtou.trollspeed.jinsb",
    "name": "TrollSpeed",
    "version": "1.0.0",
-   "author": "TrollSpeed Jinsb port",
+   "author": "Arsh Nijjar",
    "description": "A SpringBoard-resident network speed HUD inspired by Lessica's TrollSpeed.",
    "section": "Status Bar",
    "file": "packages/ch.xxtou.trollspeed.jinsb-1.0.0.json",
