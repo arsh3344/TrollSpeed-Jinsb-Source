@@ -10,7 +10,9 @@
    "description": "A SpringBoard-resident network speed HUD inspired by Lessica's TrollSpeed.",
    "section": "Status Bar",
    "file": "packages/ch.xxtou.trollspeed.jinsb-1.0.0.json",
-   "sha256": "d0be41f42a329a945772065d5fea900cc9b5c38159b36ea8cf975f2977c2c8c9"
+   "sha256": "fa9e6eff18ca058990516947e50830c5b292dbb3a093aa85bfe13e6893baab9f",
+   "icon": "icons/ch.xxtou.trollspeed.jinsb.png"
   }
- ]
+ ],
+ "icon": "icon.png"
 }
