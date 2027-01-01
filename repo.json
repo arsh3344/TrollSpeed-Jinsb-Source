@@ -1,0 +1,16 @@
+{
+ "name": "TrollSpeed",
+ "description": "TrollSpeed-style upload and download HUD for Jinsb / SpringBoard.",
+ "packages": [
+  {
+   "id": "ch.xxtou.trollspeed.jinsb",
+   "name": "TrollSpeed",
+   "version": "1.0.0",
+   "author": "TrollSpeed Jinsb port",
+   "description": "A SpringBoard-resident network speed HUD inspired by Lessica's TrollSpeed.",
+   "section": "Status Bar",
+   "file": "packages/ch.xxtou.trollspeed.jinsb-1.0.0.json",
+   "sha256": "d0be41f42a329a945772065d5fea900cc9b5c38159b36ea8cf975f2977c2c8c9"
+  }
+ ]
+}
