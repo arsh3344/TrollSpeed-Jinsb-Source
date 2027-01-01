@@ -1,0 +1,97 @@
+{
+  "id": "ch.xxtou.trollspeed.jinsb",
+  "name": "TrollSpeed",
+  "version": "1.0.0",
+  "author": "TrollSpeed Jinsb port",
+  "description": "A SpringBoard-resident network speed HUD inspired by Lessica's TrollSpeed.",
+  "section": "Status Bar",
+  "prefs": [
+    {
+      "key": "incomingOnly",
+      "title": "Incoming only",
+      "kind": "switch",
+      "default": false
+    },
+    {
+      "key": "bitsPerSecond",
+      "title": "Use bits (b/s) instead of bytes (B/s)",
+      "kind": "switch",
+      "default": false
+    },
+    {
+      "key": "arrowPrefixes",
+      "title": "Use ↑ ↓ arrows instead of ▲ ▼",
+      "kind": "switch",
+      "default": false
+    },
+    {
+      "key": "largeFont",
+      "title": "Large font",
+      "kind": "switch",
+      "default": false
+    },
+    {
+      "key": "invertedAppearance",
+      "title": "Light pill / dark text",
+      "kind": "switch",
+      "default": false
+    },
+    {
+      "key": "followLandscape",
+      "title": "Show in landscape",
+      "kind": "switch",
+      "default": false
+    },
+    {
+      "key": "alignment",
+      "title": "Alignment (0 left / 1 center / 2 right)",
+      "kind": "slider",
+      "default": 1,
+      "min": 0,
+      "max": 2,
+      "step": 1
+    },
+    {
+      "key": "useCustomFontSize",
+      "title": "Use custom font size",
+      "kind": "switch",
+      "default": false
+    },
+    {
+      "key": "fontSize",
+      "title": "Custom font size",
+      "kind": "slider",
+      "default": 9,
+      "min": 8,
+      "max": 12,
+      "step": 0.5
+    },
+    {
+      "key": "offsetX",
+      "title": "Horizontal offset",
+      "kind": "slider",
+      "default": 0,
+      "min": -100,
+      "max": 100,
+      "step": 1
+    },
+    {
+      "key": "offsetY",
+      "title": "Vertical offset",
+      "kind": "slider",
+      "default": 0,
+      "min": -50,
+      "max": 100,
+      "step": 1
+    },
+    {
+      "key": "updateInterval",
+      "title": "Refresh interval (seconds)",
+      "kind": "slider",
+      "default": 1,
+      "min": 0.5,
+      "max": 2,
+      "step": 0.5
+    }
+  ]
+}
